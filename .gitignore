@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Project generated files
+logs/
+output/
